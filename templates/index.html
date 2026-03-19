@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disease Prediction System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Medical Diagnosis Assistant</h1>
+            <p>Select your symptoms below to get a preliminary prediction.</p>
+        </header>
+
+        <main>
+            <div class="main-card">
+                <h2>Select Symptoms</h2>
+
+                <div class="symptom-form">
+                    <!-- Patient Profile Section -->
+                    <div class="profile-section"
+                        style="margin-bottom: 2rem; border-bottom: 1px solid #eee; padding-bottom: 1rem;">
+                        <h3>Patient Profile</h3>
+
+                        <!-- Layout matching user sketch -->
+                        <div class="user-profile-layout">
+                            <!-- Top Row: Name, Age, Gender -->
+                            <div style="display: flex; gap: 1rem; margin-bottom: 2rem; flex-wrap: wrap;">
+                                <div class="input-group" style="flex: 2;">
+                                    <label>Name</label>
+                                    <input type="text" id="name" placeholder="Name" class="profile-input">
+                                </div>
+                                <div class="input-group" style="flex: 1;">
+                                    <label>Age</label>
+                                    <input type="number" id="age" placeholder="Age" class="profile-input" min="0">
+                                </div>
+                                <div class="input-group" style="flex: 1;">
+                                    <label>Gender</label>
+                                    <select id="gender" class="profile-input">
+                                        <option value="Male">Male</option>
+                                        <option value="Female">Female</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <!-- Bottom Section: Height/Weight vs BMI -->
+                            <div class="profile-grid" style="align-items: stretch;">
+                                <!-- Left Column: Height then Weight -->
+                                <div class="profile-inputs"
+                                    style="display: flex; flex-direction: column; justify-content: center; gap: 1.5rem;">
+                                    <div class="input-group">
+                                        <label>Height (cm)</label>
+                                        <input type="number" step="0.1" id="height" placeholder="Ex: 175"
+                                            class="profile-input" min="0">
+                                    </div>
+                                    <div class="input-group">
+                                        <label>Weight (kg)</label>
+                                        <input type="number" step="0.1" id="weight" placeholder="Ex: 70"
+                                            class="profile-input" min="0">
+                                    </div>
+                                </div>
+
+                                <!-- Right Column: BMI Widget -->
+                                <div class="bmi-column">
+                                    <div class="bmi-linear-container">
+                                        <h4 style="color: #c0392b; margin: 0; font-size: 1.2rem;">Your BMI is</h4>
+                                        <div id="bmi-val"
+                                            style="font-size: 2.5rem; font-weight: 800; color: #333; margin: 10px 0;">--
+                                        </div>
+
+                                        <div class="bmi-scale-wrapper">
+                                            <div class="bmi-marker" id="bmi-marker"></div>
+                                            <div class="bmi-bar">
+                                                <div class="bmi-seg seg-under"></div>
+                                                <div class="bmi-seg seg-normal"></div>
+                                                <div class="bmi-seg seg-over"></div>
+                                                <div class="bmi-seg seg-obese"></div>
+                                            </div>
+                                        </div>
+
+                                        <div class="bmi-labels">
+                                            <span>Underweight</span>
+                                            <span>Normal</span>
+                                            <span>Overweight</span>
+                                            <span>Obesity</span>
+                                        </div>
+
+                                        <p class="bmi-footer">Healthy BMI range: 18.5 kg/m² - 25 kg/m²</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Symptom Input Section -->
+                    <div class="input-method-section">
+                        <h3>Describe Symptoms</h3>
+                        <p style="font-size: 0.9rem; color: #666;">Type your symptoms (e.g., "I have a headache and high
+                            fever")</p>
+                        <div style="position: relative;">
+                            <textarea id="symptom-text" rows="3" placeholder="Describe your symptoms here..."
+                                style="width: 100%; padding: 0.8rem; padding-right: 40px; border-radius: 8px; border: 1px solid #ddd; margin-bottom: 0.5rem;"></textarea>
+                            <button type="button" id="mic-btn" class="mic-button" title="Speak symptoms (Server)">
+                                <i class="fas fa-microphone"></i>
+                            </button>
+                        </div>
+
+                        <p style="text-align: center; margin: 0.5rem 0; font-weight: bold; color: #aaa;">OR SELECT FROM
+                            LIST</p>
+                    </div>
+
+                    <label>Select Symptoms :</label>
+                    <div class="dropdowns-container">
+                        {% for i in range(5) %}
+                        <select id="symptom-{{ i+1 }}" class="symptom-dropdown">
+                            <option value="" disabled selected>None</option>
+                            {% for symptom in symptoms %}
+                            <option value="{{ symptom }}">{{ symptom.replace('_', ' ').title() }}</option>
+                            {% endfor %}
+                        </select>
+                        {% endfor %}
+                    </div>
+                </div>
+
+                <div class="bottom-section">
+                    <div class="actions">
+                        <button type="button" id="predict-btn">PREDICT</button>
+                        <button type="button" id="reset-btn">RESET</button>
+                    </div>
+
+                    <div class="results-area">
+                        <div class="result-box" id="prediction-box">
+                            <p id="result-text">Prediction will show here</p>
+                        </div>
+                        <div class="result-box" id="cure-box">
+                            <p>Cures shown here</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+
+</html>

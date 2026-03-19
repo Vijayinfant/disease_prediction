@@ -1,0 +1,389 @@
+{
+    "Fungal infection": {
+        "description": "A fungal infection is a skin disease caused by a fungus. It can cause itching, irritation, and redness.",
+        "cures": [
+            "Apply antifungal creams",
+            "Keep infected area dry",
+            "Wear clean clothes",
+            "Avoid sharing personal items"
+        ]
+    },
+    "Allergy": {
+        "description": "An allergy is an immune system response to a foreign substance that's not typically harmful to your body.",
+        "cures": [
+            "Avoid allergens",
+            "Take antihistamines",
+            "Use saline nasal sprays",
+            "Keep home clean"
+        ]
+    },
+    "GERD": {
+        "description": "Gastroesophageal reflux disease (GERD) happens when stomach acid frequently flows back into the tube connecting your mouth and stomach.",
+        "cures": [
+            "Avoid spicy foods",
+            "Eat smaller meals",
+            "Wait 3 hours before lying down",
+            "Lose weight if needed"
+        ]
+    },
+    "Chronic cholestasis": {
+        "description": "Chronic cholestasis is a condition where bile cannot flow from the liver to the duodenum.",
+        "cures": [
+            "Cold baths for itching",
+            "Ursodeoxycholic acid",
+            "Vitamin K supplements",
+            "Consult a specialist"
+        ]
+    },
+    "Drug Reaction": {
+        "description": "An adverse drug reaction is an injury caused by taking medication.",
+        "cures": [
+            "Stop the medication immediately",
+            "Take antihistamines",
+            "Drink plenty of water",
+            "Seek medical attention"
+        ]
+    },
+    "Peptic ulcer diseae": {
+        "description": "Peptic ulcers are open sores that develop on the inside lining of your stomach and the upper portion of your small intestine.",
+        "cures": [
+            "Antibiotics for H. pylori",
+            "Proton pump inhibitors",
+            "Antacids",
+            "Avoid NSAIDs"
+        ]
+    },
+    "AIDS": {
+        "description": "Acquired immunodeficiency syndrome (AIDS) is a chronic, potentially life-threatening condition caused by the human immunodeficiency virus (HIV).",
+        "cures": [
+            "Antiretroviral therapy (ART)",
+            "Healthy diet",
+            "Regular exercise",
+            "Avoid infections"
+        ]
+    },
+    "Diabetes ": {
+        "description": "Diabetes is a disease that occurs when your blood glucose, also called blood sugar, is too high.",
+        "cures": [
+            "Insulin therapy",
+            "Healthy diet",
+            "Regular exercise",
+            "Monitor blood sugar"
+        ]
+    },
+    "Gastroenteritis": {
+        "description": "Gastroenteritis is an inflammation of the lining of the intestines caused by a virus, bacteria, or parasites.",
+        "cures": [
+            "Stay hydrated",
+            "Rest",
+            "Eat bland foods",
+            "Probiotics"
+        ]
+    },
+    "Bronchial Asthma": {
+        "description": "Asthma is a condition in which your airways narrow and swell and may produce extra mucus.",
+        "cures": [
+            "Inhalers (Bronchodilators)",
+            "Avoid triggers",
+            "Breathing exercises",
+            "Steroids"
+        ]
+    },
+    "Hypertension ": {
+        "description": "Hypertension (high blood pressure) is a common condition in which the long-term force of the blood against your artery walls is high enough that it may eventually cause health problems.",
+        "cures": [
+            "Reduce salt intake",
+            "Regular exercise",
+            "Lose weight",
+            "Medication"
+        ]
+    },
+    "Migraine": {
+        "description": "A migraine is a headache that can cause severe throbbing pain or a pulsing sensation, usually on one side of the head.",
+        "cures": [
+            "Pain relievers",
+            "Rest in a quiet, dark room",
+            "Stay hydrated",
+            "Manage stress"
+        ]
+    },
+    "Cervical spondylosis": {
+        "description": "Cervical spondylosis is a general term for age-related wear and tear affecting the spinal disks in your neck.",
+        "cures": [
+            "Physical therapy",
+            "Neck exercises",
+            "Heat or ice therapy",
+            "Pain relievers"
+        ]
+    },
+    "Paralysis (brain hemorrhage)": {
+        "description": "Paralysis caused by a brain hemorrhage involves the loss of muscle function in part of your body.",
+        "cures": [
+            "Physical therapy",
+            "Occupational therapy",
+            "Medication",
+            "Surgery (in severe cases)"
+        ]
+    },
+    "Jaundice": {
+        "description": "Jaundice is a condition in which the skin, whites of the eyes and mucous membranes turn yellow because of a high level of bilirubin.",
+        "cures": [
+            "Treat underlying cause",
+            "Stay hydrated",
+            "Eat a healthy diet",
+            "Avoid alcohol"
+        ]
+    },
+    "Malaria": {
+        "description": "Malaria is a disease caused by a plasmodium parasite, transmitted by the bite of infected mosquitoes.",
+        "cures": [
+            "Antimalarial medication",
+            "Rest",
+            "Fluids",
+            "Fever management"
+        ]
+    },
+    "Chicken pox": {
+        "description": "Chickenpox is a highly contagious disease caused by the varicella-zoster virus (VZV).",
+        "cures": [
+            "Calamine lotion",
+            "Oatmeal baths",
+            "Antihistamines",
+            "Rest"
+        ]
+    },
+    "Dengue": {
+        "description": "Dengue fever is a mosquito-borne tropical disease caused by the dengue virus.",
+        "cures": [
+            "Rest",
+            "Fluid intake",
+            "Pain relievers (avoid aspirin)",
+            "Monitor platelets"
+        ]
+    },
+    "Typhoid": {
+        "description": "Typhoid fever is a bacterial infection that can spread throughout the body, affecting many organs.",
+        "cures": [
+            "Antibiotics",
+            "Fluids",
+            "Healthy diet",
+            "Good hygiene"
+        ]
+    },
+    "hepatitis A": {
+        "description": "Hepatitis A is a highly contagious liver infection caused by the hepatitis A virus.",
+        "cures": [
+            "Rest",
+            "Hydration",
+            "Avoid alcohol",
+            "Eat small meals"
+        ]
+    },
+    "Hepatitis B": {
+        "description": "Hepatitis B is a serious liver infection caused by the hepatitis B virus (HBV).",
+        "cures": [
+            "Antiviral medications",
+            "Interferon injections",
+            "Liver transplant (severe cases)",
+            "Vaccination (preventive)"
+        ]
+    },
+    "Hepatitis C": {
+        "description": "Hepatitis C is a viral infection that causes liver inflammation, sometimes leading to serious liver damage.",
+        "cures": [
+            "Antiviral medications",
+            "Avoid alcohol",
+            "Healthy diet",
+            "Vaccination for A & B"
+        ]
+    },
+    "Hepatitis D": {
+        "description": "Hepatitis D is a liver infection caused by the hepatitis D virus (HDV).",
+        "cures": [
+            "Interferon alpha",
+            "Liver transplant",
+            "Manage symptoms",
+            "Prevent Hepatitis B"
+        ]
+    },
+    "Hepatitis E": {
+        "description": "Hepatitis E is a liver disease caused by the hepatitis E virus (HEV).",
+        "cures": [
+            "Rest",
+            "Hydration",
+            "Nutritious diet",
+            "Avoid alcohol"
+        ]
+    },
+    "Alcoholic hepatitis": {
+        "description": "Alcoholic hepatitis is inflammation of the liver caused by drinking alcohol.",
+        "cures": [
+            "Stop drinking alcohol",
+            "Nutritional support",
+            "Corticosteroids",
+            "Liver transplant"
+        ]
+    },
+    "Tuberculosis": {
+        "description": "Tuberculosis (TB) is a potentially serious infectious disease that mainly affects your lungs.",
+        "cures": [
+            "Antibiotics (long course)",
+            "Directly observed therapy",
+            "Healthy diet",
+            "Adequate rest"
+        ]
+    },
+    "Common Cold": {
+        "description": "The common cold is a viral infection of your nose and throat (upper respiratory tract).",
+        "cures": [
+            "Rest",
+            "Fluids",
+            "Over-the-counter cold remedies",
+            "Gargle salt water"
+        ]
+    },
+    "Pneumonia": {
+        "description": "Pneumonia is an infection that inflames the air sacs in one or both lungs.",
+        "cures": [
+            "Antibiotics",
+            "Cough medicine",
+            "Fever reducers",
+            "Rest"
+        ]
+    },
+    "Dimorphic hemmorhoids(piles)": {
+        "description": "Hemorrhoids are swollen veins in your lower rectum.",
+        "cures": [
+            "High-fiber diet",
+            "Sitz baths",
+            "Topical treatments",
+            "Staying hydrated"
+        ]
+    },
+    "Heart attack": {
+        "description": "A heart attack occurs when the flow of blood to the heart is blocked.",
+        "cures": [
+            "Emergency medical attention",
+            "Aspirin",
+            "Clot busters",
+            "Surgery"
+        ]
+    },
+    "Varicose veins": {
+        "description": "Varicose veins are twisted, enlarged veins.",
+        "cures": [
+            "Compression stockings",
+            "Exercise",
+            "Elevate legs",
+            "Sclerotherapy"
+        ]
+    },
+    "Hypothyroidism": {
+        "description": "Hypothyroidism (underactive thyroid) is a condition in which your thyroid gland doesn't produce enough of certain crucial hormones.",
+        "cures": [
+            "Synthetic thyroid hormone",
+            "Dietary changes",
+            "Exercise",
+            "Stress management"
+        ]
+    },
+    "Hyperthyroidism": {
+        "description": "Hyperthyroidism (overactive thyroid) occurs when your thyroid gland produces too much of the hormone thyroxine.",
+        "cures": [
+            "Anti-thyroid medications",
+            "Radioactive iodine",
+            "Beta blockers",
+            "Surgery"
+        ]
+    },
+    "Hypoglycemia": {
+        "description": "Hypoglycemia is a condition in which your blood sugar (glucose) level is lower than normal.",
+        "cures": [
+            "Consume fast-acting carbs",
+            "Check blood sugar",
+            "Regular meals",
+            "Medication adjustment"
+        ]
+    },
+    "Osteoarthristis": {
+        "description": "Osteoarthritis is the most common form of arthritis, affecting millions of people worldwide.",
+        "cures": [
+            "Pain relievers",
+            "Physical therapy",
+            "Weight loss",
+            "Joint replacement"
+        ]
+    },
+    "Arthritis": {
+        "description": "Arthritis is the swelling and tenderness of one or more of your joints.",
+        "cures": [
+            "Anti-inflammatory medication",
+            "Physical therapy",
+            "Exercise",
+            "Weight management"
+        ]
+    },
+    "(vertigo) Paroymsal  Positional Vertigo": {
+        "description": "Benign paroxysmal positional vertigo (BPPV) is one of the most common causes of vertigo.",
+        "cures": [
+            "Canalith repositioning maneuvers",
+            "Balance therapy",
+            "Watchful waiting",
+            "Medication"
+        ]
+    },
+    "Acne": {
+        "description": "Acne is a skin condition that occurs when your hair follicles become plugged with oil and dead skin cells.",
+        "cures": [
+            "Topical creams",
+            "Antibiotics",
+            "Salicylic acid",
+            "Proper skincare"
+        ]
+    },
+    "Urinary tract infection": {
+        "description": "A urinary tract infection (UTI) is an infection in any part of your urinary system.",
+        "cures": [
+            "Antibiotics",
+            "Drink plenty of water",
+            "Cranberry juice",
+            "Probiotics"
+        ]
+    },
+    "Psoriasis": {
+        "description": "Psoriasis is a skin disease that causes a rash with itchy, scaly patches, most commonly on the knees, elbows, trunk and scalp.",
+        "cures": [
+            "Topical corticosteroids",
+            "Light therapy",
+            "Moisturizers",
+            "Systemic medications"
+        ]
+    },
+    "Impetigo": {
+        "description": "Impetigo is a common and highly contagious skin infection that mainly affects infants and young children.",
+        "cures": [
+            "Antibiotic cream",
+            "Oral antibiotics",
+            "Good hygiene",
+            "Cover sores"
+        ]
+    },
+    "COVID-19": {
+        "description": "COVID-19 is an infectious disease caused by the SARS-CoV-2 virus. Most people infected with the virus will experience mild to moderate respiratory illness.",
+        "cures": [
+            "Isolate yourself",
+            "Monitor oxygen levels",
+            "Rest and hydration",
+            "Seek medical attention if breathing is difficult"
+        ]
+    },
+    "Anemia": {
+        "description": "Anemia is a condition in which you lack enough healthy red blood cells to carry adequate oxygen to your body's tissues.",
+        "cures": [
+            "Iron supplements",
+            "Vitamin B12 supplements",
+            "Diet rich in green leafy vegetables",
+            "Treat underlying cause"
+        ]
+    }
+}

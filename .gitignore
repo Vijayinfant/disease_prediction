@@ -1,0 +1,23 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest
+.pytest_cache/
+
+# VS Code
+.vscode/
+
+# Ignore models if needed, though they are likely part of the app. We won't ignore them for now.
+# However, caching or dataset stuff can be big. We'll leave data/ and models/ in for now
+# unless they are large, but earlier I saw models was ~13MB combined, which is small enough for git.
