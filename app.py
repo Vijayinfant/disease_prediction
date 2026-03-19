@@ -11,14 +11,18 @@ import zipfile
 import speech_recognition as sr
 
 # Initialize NLTK
+nltk_data_dir = os.environ.get('NLTK_DATA', '/tmp/nltk_data')
+os.makedirs(nltk_data_dir, exist_ok=True)
+nltk.data.path.append(nltk_data_dir)
+
 try:
     nltk.data.find('tokenizers/punkt')
     nltk.data.find('corpora/stopwords')
 except (LookupError, zipfile.BadZipFile):
     print("NLTK data missing or corrupted. Downloading...")
-    nltk.download('punkt', force=True)
-    nltk.download('stopwords', force=True)
-    nltk.download('punkt_tab', force=True)
+    nltk.download('punkt', download_dir=nltk_data_dir, force=True)
+    nltk.download('stopwords', download_dir=nltk_data_dir, force=True)
+    nltk.download('punkt_tab', download_dir=nltk_data_dir, force=True)
 
 app = Flask(__name__)
 
