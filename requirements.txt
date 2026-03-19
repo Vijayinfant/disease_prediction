@@ -6,3 +6,4 @@ joblib
 nltk
 shap
 SpeechRecognition
+gunicorn
